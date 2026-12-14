@@ -1,16 +1,30 @@
-## Hi there 👋
+# Abel-Raul Mazilu
 
-<!--
-**abelm21/abelm21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering | Computer Science
 
-Here are some ideas to get you started:
+Eindhoven, Netherlands
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+ICT student at Fontys University of Applied Sciences,
+currently pursuing a Computer Science and Engineering
+pre-master at Eindhoven University of Technology.
+
+Interested in software engineering, algorithms,
+distributed systems, artificial intelligence math and logic.
+
+## Featured Projects
+
+### DVerse Communication Platform 2.0
+
+Collaborative research project at Fontys ICT.
+
+A distributed multi-agent communication platform
+designed for human-AI collaboration built using Rust, Python, Zenoh, focused on security and agent-to-agent communication
+
+[View repository](https://github.com/fuas-dverse/dverse-communication-platform-2.0)
+
+## Education
+
+- TU/e — Pre-Master Computer Science and Engineering (Currently studying)
+- Fontys — Bachelor ICT (Expected to graduate July 2027)
